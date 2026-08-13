@@ -32,9 +32,9 @@ namespace NumberGuessingGame
                 }
 
                 Console.Write("\nplay again (y/n): ");
-                string confrim = Console.ReadLine().Trim().ToLower();
+                string confirm = Console.ReadLine().Trim().ToLower();
 
-                playAgain = confrim == "y";
+                playAgain = confirm == "y";
 
                 if (playAgain)
                 {

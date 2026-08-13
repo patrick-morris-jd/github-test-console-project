@@ -17,7 +17,7 @@ namespace SimpleCalculator
 
                 if (operation == Operations.SquareRoot)
                 {
-                    RunUneryOpt(operation);
+                    RunUnaryOperation(operation);
                 }
                 else if (operation == Operations.Exit)
                 {
@@ -25,7 +25,7 @@ namespace SimpleCalculator
                 }
                 else
                 {
-                    RunBinaryOpt(operation);
+                    RunBinaryOperation(operation);
                 }
             }
 
@@ -74,7 +74,7 @@ namespace SimpleCalculator
             }
         }
 
-        private void RunBinaryOpt(Operations opt)
+        private void RunBinaryOperation(Operations opt)
         {
             Console.WriteLine();
             double num1 = ReadConsoleInput("your first number");
@@ -120,7 +120,7 @@ namespace SimpleCalculator
             Console.WriteLine($"\n{num1} {symbol} {num2} = {result}\n");
         }
 
-        private void RunUneryOpt(Operations opt)
+        private void RunUnaryOperation(Operations opt)
         {
             Console.WriteLine();
             double num = ReadConsoleInput("your number");
